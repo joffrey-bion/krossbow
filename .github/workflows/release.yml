@@ -42,7 +42,7 @@ jobs:
           key: konan-${{ runner.os }}
 
       - name: Release
-        uses: joffrey-bion/gradle-library-release-action@v2
+        uses: joffrey-bion/gradle-library-release-action@v3
         with:
           version: ${{ inputs.version }}
           gpg-signing-key: ${{ secrets.GPG_SECRET_ASCII_ARMORED }}
